@@ -1,10 +1,11 @@
 # TaskManager
 A responsive Task Management Application that allows users to add, edit, delete, and mark tasks as completed. Built using HTML, CSS, JavaScript, and Local Storage.
-📋 Task Management Application
+
+# 📋 Task Management Application
 
 A simple and responsive Task Management Application built using HTML, CSS, and JavaScript.
 
-🚀 Features
+## 🚀 Features
 
 ✅ Add New Tasks
 
@@ -22,16 +23,16 @@ A simple and responsive Task Management Application built using HTML, CSS, and J
 
 ---
 
-🛠️ Technologies Used
+## 🛠️ Technologies Used
 
-- 🌐 HTML
-- 🎨 CSS
-- ⚡ JavaScript
-- 💾 Local Storage
+* 🌐 HTML
+* 🎨 CSS
+* ⚡ JavaScript
+* 💾 Local Storage
 
 ---
 
-📂 Project Structure
+## 📂 Project Structure
 
 TaskManager/
 
@@ -45,31 +46,31 @@ TaskManager/
 
 ---
 
-📸 Application Functions
+## 📸 Application Functions
 
-➕ Add Task
+### ➕ Add Task
 
 Users can add new tasks to the task list.
 
-✏️ Edit Task
+### ✏️ Edit Task
 
 Users can modify existing tasks.
 
-🗑️ Delete Task
+### 🗑️ Delete Task
 
 Users can remove tasks from the list.
 
-✔️ Complete Task
+### ✔️ Complete Task
 
 Users can mark tasks as completed.
 
-💾 Local Storage
+### 💾 Local Storage
 
 Tasks remain saved even after refreshing the page.
 
 ---
 
-🎯 Learning Outcomes
+## 🎯 Learning Outcomes
 
 Through this project, I learned how to build an interactive web application using HTML, CSS, and JavaScript. I gained hands-on experience in creating user-friendly interfaces, handling user interactions through DOM Manipulation, and implementing CRUD operations such as adding, editing, updating, and deleting tasks.
 
